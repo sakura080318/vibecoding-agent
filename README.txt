@@ -1,32 +1,6 @@
-题目
-基于多智能协作和人智对齐的小游戏AIcoding自动化生成与智能评测平台
-核心功能：
-
-agent设计与编排
-    seesion loop mcp TOOL UES SKILL
-
-
-多智能协作
-    编排者模式（主框架）
-    路由模式（评测子系统）
-
-人智对齐---最后做不出来没关系，壳子画上
-    价值观对齐-自动评测
-        检测算法
-            语料库
-            评测脚本
-            判定指标
-
-
-功能：
-用户端：
-    小游戏生成
-    流量预测
-    热门推送
-    在线社区
-管理员：
-    指令库管理
-    风格库管理
-    社区管理
-    流量预测
-    热门推送
+启动
+npm install
+$env:VIBE_API_KEY  = "sk-你的key"
+$env:VIBE_BASE_URL = "https://api.deepseek.com/v1"
+$env:VIBE_MODEL    = "deepseek-chat"
+node src/main.ts
